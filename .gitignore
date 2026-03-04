@@ -1,0 +1,26 @@
+# Gradle
+build/
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# NeoForge
+run/
+runs/
+src/generated/
+logs/
+repo/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "key.howtheheck.open": "Open How The Heck",
+  "key.categories.howtheheck": "How The Heck",
+  "screen.howtheheck.title": "How The Heck?",
+  "howtheheck.chat.placeholder": "Ask something...",
+  "howtheheck.chat.send": "Ask",
+  "howtheheck.chat.thinking": "Thinking...",
+  "howtheheck.tab.chat": "Chat",
+  "howtheheck.tab.projects": "Projects",
+  "howtheheck.projects.new": "New Project",
+  "howtheheck.projects.plan": "Plan with AI",
+  "howtheheck.projects.add_todo": "Add Step",
+  "howtheheck.config.provider": "AI Provider (anthropic / openai)",
+  "howtheheck.config.apiKey": "API Key",
+  "howtheheck.config.apiEndpoint": "API Endpoint URL",
+  "howtheheck.config.model": "AI Model",
+  "howtheheck.config.maxTokens": "Max Response Tokens",
+  "howtheheck.config.fontScale": "Font Scale %"
+}
